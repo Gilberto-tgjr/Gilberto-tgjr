@@ -1,24 +1,29 @@
-# 👋 Olá, eu sou o Gilberto!
+# Olá, eu sou o Gilberto 👋
 
-🎯 Atuo como Analista de Suporte nas Redes Sociais pelo PicPay, conectando tecnologia e empatia para resolver problemas reais dos nossos usuários.
+**Customer Experience + dados + código.** Cinco anos em fintech, da linha de frente à instância final de reclamações,
+e agora levando essa visão de operação para a tecnologia: SQL, automação e Python.
 
-👨‍💻 Atualmente sou estudante de programação com foco em **desenvolvimento de software**, explorando principalmente a linguagem **Java** e conceitos fundamentais de lógica e estrutura de dados.
+📍 Vila Velha, ES · 🎓 Bacharelado em Ciências da Computação (em andamento) · 💼 Aberto a oportunidades em CX, Relacionamento e Ouvidoria (Grande Vitória ou remoto)
 
-🧠 Tenho interesse em:
-- Desenvolvimento backend
-- Soluções digitais que otimizem a experiência do usuário
-- Tecnologia aplicada ao atendimento ao cliente
+## O que eu faço
+- **Atendimento e relacionamento de ponta a ponta:** N1, backoffice de crédito, redes sociais (N2) e instância final (N3), com foco em causa-raiz e não só no sintoma.
+- **Dados para decidir:** consultas SQL, análise de indicadores (NPS, SLA, TMA, CSAT) e investigação com Engenharia, Produto e Operações via Jira, Slack e Zendesk.
+- **Código para resolver:** Python, automação e ferramentas que tiram trabalho manual do caminho.
 
-🌱 Em constante aprendizado. Além de Java, também venho explorando outras ferramentas que possam me ajudar a construir soluções mais inteligentes no futuro.
+## Projeto em destaque (em breve público)
+**HECATE G5 MAX para Linux:** app não oficial, em Python e Qt, para um headset gamer que só tinha software para Windows.
+Protocolo USB HID obtido por engenharia reversa (captura de tráfego e análise do software oficial), bateria e configurações do
+dispositivo, equalizador e efeitos pelo PipeWire/EasyEffects, testes automatizados e CI.
 
-💬 Gosto de compartilhar conhecimento, trocar ideias e crescer junto com a comunidade. Sempre aberto a conversar, colaborar e aprender.
+## Ferramentas
+Zendesk · Jira · SQL (Azure Databricks) · Python · Git · Linux (Fedora) · Excel e Google Sheets
 
-📫 Como me encontrar: [LinkedIn](https://www.linkedin.com/in/gilbertoteixeiraguedes/)
-
-😄 Pronomes: ele/dele
-
-⚡ Curiosidade: Vim do atendimento, mas encontrei na tecnologia um novo caminho pra continuar ajudando pessoas — só que agora com código.
+## Contato
+[LinkedIn](https://www.linkedin.com/in/gilbertoteixeiraguedes/)
 
 ---
 
-🛠️ _Esse perfil está sempre em construção, assim como eu. Obrigado por passar por aqui!_
+### English summary
+Customer experience professional with 5 years in fintech (frontline, credit back office, social media and final-escalation
+complaint handling), now building skills in SQL, automation and Python. Currently reverse-engineering the USB protocol of a
+gaming headset to build its first Linux app. Open to CX, customer relations and ombudsman roles in Greater Vitória (Brazil) or remote.
